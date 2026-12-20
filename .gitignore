@@ -1,0 +1,11 @@
+/snell-v6-psk
+/snell-v6-psk.exe
+/dist/
+*.exe
+*.test
+*.out
+coverage.txt
+.DS_Store
+Thumbs.db
+*.tar.gz
+*.zip
